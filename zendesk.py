@@ -14,10 +14,10 @@ class ZendeskClient:
         self.base_url = f"https://{subdomain}.zendesk.com/api/v2"
         self.auth = (f"{email}/token", token)
         self.views = {
-            "MailPoet Happiness": os.getenv("MAILPOET_HAPPINESS_VIEW_ID"),
-            "MailPoet Banned Users and Abuse": os.getenv("MAILPOET_BANNED_ABUSE_VIEW_ID"),
-            "WooPayments": os.getenv("WOOPAYMENTS_VIEW_ID"),
-            "Shipping": os.getenv("SHIPPING_VIEW_ID"),
+            "Queue 1": os.getenv("ZENDESK_VIEW_1_ID"),
+            "Queue 2": os.getenv("ZENDESK_VIEW_2_ID"),
+            "Queue 3": os.getenv("ZENDESK_VIEW_3_ID"),
+            "Queue 4": os.getenv("ZENDESK_VIEW_4_ID"),
         }
 
     def _get(self, url: str) -> dict:

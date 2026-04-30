@@ -50,7 +50,7 @@ Open `.env` and fill in your credentials:
 | `ZENDESK_SUBDOMAIN` | Your Zendesk URL: `yoursubdomain.zendesk.com` |
 | `ZENDESK_EMAIL` | Your Zendesk login email |
 | `ZENDESK_API_TOKEN` | Zendesk Admin → Apps & Integrations → APIs → Zendesk API → Add Token |
-| `MAILPOET_HAPPINESS_VIEW_ID` | Open the view in Zendesk → check the URL: `.../agent/filters/123456789` |
+| `ZENDESK_VIEW_1_ID` … `ZENDESK_VIEW_4_ID` | Open the view in Zendesk → check the URL: `.../agent/filters/123456789` — add one per queue you want monitored |
 | `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com) |
 | `SLACK_WEBHOOK_URL` | Optional — [api.slack.com/apps](https://api.slack.com/apps) → Your App → Incoming Webhooks |
 
